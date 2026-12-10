@@ -27,4 +27,3 @@
 .equ VIDAS_INICIAIS, 3
 
 .endif
-.end
