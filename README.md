@@ -4,6 +4,18 @@ Jogo de conversão binário → hexadecimal em assembly **Nios II**, feito para 
 
 Um número-alvo hexadecimal (0 a F) surge no display **HEX7** e anda em direção a **HEX1**. O jogador monta o mesmo valor em binário nas chaves **SW[17:14]**, que aparece em tempo real no display **HEX0**. Acertar antes que o alvo chegue rende pontos e deixa o jogo mais rápido; errar custa uma vida.
 
+## Plano de Ação
+
+- Módulo assembly para conectar os switches 17-14 ao display de 7 segmentos HEX0, mostrando o valor binário definido nos switches no display  
+- Módulo assembly para implementar o “alvo”, como ele é gerado (escrever uma sequência prévia de números que serão o alvo?), o movimento do alvo do HEX7 até o HEX0  
+- Implementar o próximo alvo nos LEDs vermelhos  
+- Implementar um módulo para comparar o alvo com o HEX0  
+- Implementar os botões de start/restart, pause/unpause e guess no KEY1,  KEY2 e KEY3 (o guess pode ser acionado tanto pelo KEY3 quanto pelo momento em que o alvo chega no display HEX1)  
+- Implementar o sistema de vidas nos LEDs verdes e conectar com o gameplay (3 vidas?)  
+- aumento da velocidade do alvo a cada rodada  
+- Implementar o sistema de pontuação  
+- Modularizar o código
+
 ## Como jogar
 
 1. Carregue o programa na placa pelo Altera Monitor (veja [Como compilar e executar](#como-compilar-e-executar)) e abra o terminal do Monitor.
